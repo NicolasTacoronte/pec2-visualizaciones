@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PEC2 — Visualización de Datos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Literata:wght@300;400;600&display=swap" rel="stylesheet"/>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #0d1117;
+      color: #e6edf3;
+      font-family: 'Literata', Georgia, serif;
+      min-height: 100vh;
+      padding: 3rem 1.5rem;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    header { margin-bottom: 3rem; }
+    header h1 {
+      font-family: 'Space Mono', monospace;
+      font-size: clamp(1.2rem, 4vw, 2rem);
+      color: #58a6ff;
+      letter-spacing: -0.03em;
+      line-height: 1.2;
+    }
+    header p {
+      margin-top: 0.6rem;
+      color: #7d8590;
+      font-size: 0.9rem;
+      font-weight: 300;
+    }
+    .cards { display: flex; flex-direction: column; gap: 1.2rem; }
+    .card {
+      background: #161b22;
+      border: 1px solid #21262d;
+      border-radius: 10px;
+      padding: 1.5rem 1.8rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 1.5rem;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color .2s, background .2s;
+    }
+    .card:hover {
+      border-color: #388bfd;
+      background: #1c2128;
+    }
+    .card-num {
+      font-family: 'Space Mono', monospace;
+      font-size: 2rem;
+      font-weight: 700;
+      color: #21262d;
+      flex-shrink: 0;
+      line-height: 1;
+      margin-top: 0.2rem;
+      min-width: 2.5rem;
+    }
+    .card:hover .card-num { color: #388bfd22; }
+    .card-body { flex: 1; }
+    .card-tag {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.65rem;
+      color: #388bfd;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 0.4rem;
+    }
+    .card-title {
+      font-family: 'Space Mono', monospace;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #e6edf3;
+      margin-bottom: 0.4rem;
+    }
+    .card-desc {
+      font-size: 0.85rem;
+      color: #7d8590;
+      line-height: 1.6;
+      font-weight: 300;
+    }
+    .card-arrow {
+      font-size: 1.2rem;
+      color: #388bfd;
+      align-self: center;
+      opacity: 0;
+      transition: opacity .2s;
+    }
+    .card:hover .card-arrow { opacity: 1; }
+    footer {
+      margin-top: 3rem;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.7rem;
+      color: #484f58;
+      border-top: 1px solid #21262d;
+      padding-top: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>PEC2 — Técnicas de Visualización de Datos</h1>
+    <p>Tres técnicas aplicadas a datos de clima y medio ambiente</p>
+  </header>
+
+  <div class="cards">
+
+    <a class="card" href="line-chart.html">
+      <div class="card-num">01</div>
+      <div class="card-body">
+        <div class="card-tag">Grupo I — Básicas y populares</div>
+        <div class="card-title">Line Chart</div>
+        <div class="card-desc">
+          Evolución de las anomalías de temperatura de la superficie del mar entre 1880 y 2020.
+          Permite observar tendencias y el efecto del calentamiento global.
+        </div>
+      </div>
+      <div class="card-arrow">→</div>
+    </a>
+
+    <a class="card" href="radar-chart.html">
+      <div class="card-num">02</div>
+      <div class="card-body">
+        <div class="card-tag">Grupo II — Habituales y específicas</div>
+        <div class="card-title">Radar Chart</div>
+        <div class="card-desc">
+          Comparativa de las emisiones de cinco países en 2020:
+          CO₂, gases de efecto invernadero, metano, energía per cápita
+          y porcentaje de emisiones globales.
+        </div>
+      </div>
+      <div class="card-arrow">→</div>
+    </a>
+
+    <a class="card" href="upset-plot.html">
+      <div class="card-num">03</div>
+      <div class="card-body">
+        <div class="card-tag">Grupo III — Menos habituales o específicas</div>
+        <div class="card-title">UpSet Plot</div>
+        <div class="card-desc">
+          Co-ocurrencia de fenómenos climáticos extremos en estados de EE.UU.
+          entre 2010 y 2022: inundaciones, tornados, sequías, olas de calor
+          e incendios forestales y sus intersecciones.
+        </div>
+      </div>
+      <div class="card-arrow">→</div>
+    </a>
+
+  </div>
+
+  <footer>
+    PEC2 · Visualización de Datos · Nicolás Tacoronte Castellano · Marzo 2026
+  </footer>
+</div>
+</body>
+</html>
