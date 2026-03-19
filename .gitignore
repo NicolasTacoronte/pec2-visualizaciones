@@ -1,0 +1,5 @@
+noaa_data/
+__pycache__/
+.DS_Store
+codigos_env/
+*.csv
